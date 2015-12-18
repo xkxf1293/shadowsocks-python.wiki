@@ -3,16 +3,18 @@
 Create a config file ``/etc/shadowsocks.json``. Example:
 ------
 
-``{``
-    ``"server":"my_server_ip",``
-    ``"server_port":8388,``
-    ``"local_address": "127.0.0.1",``
-    ``"local_port":1080,``
-    ``"password":"mypassword",``
-    ``"timeout":300,``
-    ``"method":"aes-256-cfb",``
-    ``"fast_open": false``
-``}``
+::
+
+{
+    "server":"my_server_ip",
+    "server_port":8388,
+    "local_address": "127.0.0.1",
+    "local_port":1080,
+    "password":"mypassword",
+    "timeout":300,
+    "method":"aes-256-cfb",
+    "fast_open": false
+}
 
 Explanation of the fields:
 ------
