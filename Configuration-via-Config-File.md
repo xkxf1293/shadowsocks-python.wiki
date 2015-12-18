@@ -3,8 +3,7 @@
 Create a config file ``/etc/shadowsocks.json``. Example:
 ------
 
-::
-{
+```{
     "server":"my_server_ip",
     "server_port":8388,
     "local_address": "127.0.0.1",
@@ -14,6 +13,7 @@ Create a config file ``/etc/shadowsocks.json``. Example:
     "method":"aes-256-cfb",
     "fast_open": false
 }
+```
 
 Explanation of the fields:
 ------
@@ -33,14 +33,13 @@ Explanation of the fields:
 To run in the foreground:
 ------
 
-::
 
-ssserver -c /etc/shadowsocks.json
+```ssserver -c /etc/shadowsocks.json
 
 To run in the background:
 ------
 
-::
 
-ssserver -c /etc/shadowsocks.json -d start
+```ssserver -c /etc/shadowsocks.json -d start
 ssserver -c /etc/shadowsocks.json -d stop
+```
